@@ -27,6 +27,7 @@ Plug("nvim-lualine/lualine.nvim") -- improved status line
 Plug("numToStr/FTerm.nvim") -- floating terminal
 Plug("roobert/search-replace.nvim") -- better search and replace
 Plug("romus204/tree-sitter-manager.nvim") -- treesitter install manager
+Plug("MeanderingProgrammer/render-markdown.nvim")
 
 vim.call("plug#end")
 
@@ -46,3 +47,4 @@ require("plugins.lualine")
 require("plugins.FTerm")
 require("plugins.search-replace")
 require("plugins.tree-sitter-manager")
+require("plugins.render-markdown")
